@@ -1,0 +1,10 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","properties":{"nombre":"Administración 'El Gato Negro'","direccion":"Calle Ganada, 5","municipio":"Málaga","premio":"El Gordo","numero":11.076},"geometry":{"type":"Point","coordinates":[-4.42146,36.721513]}},
+{"type":"Feature","properties":{"nombre":"Administración 3 'Virgen de la Esperanza'","direccion":"Calle Almáchar, 2","municipio":"Mijas","premio":"Cuarto","numero":63.042},"geometry":{"type":"Point","coordinates":[-4.632439,36.5449]}},
+{"type":"Feature","properties":{"nombre":"Administración 'El Gato Negro'","direccion":"Calle Ganada, 5","municipio":"Málaga","premio":"Segundo","numero":41.078},"geometry":{"type":"Point","coordinates":[-4.421004,36.72151]}},
+{"type":"Feature","properties":{"nombre":"Administración 4 'Pedro Romero'","direccion":"Calle Molino, 1","municipio":"Ronda","premio":"Segundo","numero":41.078},"geometry":{"type":"Point","coordinates":[-5.16612,36.743731]}},
+{"type":"Feature","properties":{"nombre":"Administración del Bajondillo","direccion":"Paseo Martítimo, 19","municipio":"Torremolinos","premio":"Quinto","numero":9.445},"geometry":{"type":"Point","coordinates":[-4.479999,36.64183]}},
+{"type":"Feature","properties":{"nombre":"Administración 51 'La Gata Loca'","direccion":"Calle Catapilco, 3","municipio":"Málaga","premio":"Quinto","numero":9.445},"geometry":{"type":"Point","coordinates":[-4.453674,36.690615]}},
+{"type":"Feature","properties":{"nombre":"Administración 'El Torcal'","direccion":"Avenida de la Legión, 5","municipio":"Antequera","premio":"Quinto","numero":94.529},"geometry":{"type":"Point","coordinates":[-4.565495,37.018396]}},
+{"type":"Feature","properties":{"nombre":"Administración 1 'Ntra. Sra. de Fátima'","direccion":" Calle Martínez, 7","municipio":"Málaga","premio":"Quinto","numero":94.529},"geometry":{"type":"Point","coordinates":[-4.422426,36.718509]}}
+]}
